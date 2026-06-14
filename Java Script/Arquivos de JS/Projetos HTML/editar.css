@@ -1,0 +1,27 @@
+body{
+    background-color: rgba(22, 64, 250, 0.966);
+    font: normal 15pt arial
+    
+    
+}
+header{
+    text-align: center;
+    color: white;
+}
+section{
+    background-color: white;
+    border-radius: 40px;
+    padding: 17px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 30px 30px 30px;
+}
+div{
+    text-align: center;
+    padding: 7px;
+    
+}
+footer{
+    height: 500px;
+    text-align: center;
+}

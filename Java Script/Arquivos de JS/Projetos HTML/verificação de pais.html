@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de países</title>
+</head>
+<style>
+    body{
+        background-color: rgb(255, 169, 57);
+        font: normal 15pt arial;
+    }
+</style>
+<body>
+  
+  <h1>Países</h1> 
+
+   Introduza o seu país:<input type="string" nome="tn" id="bg">
+   <input type="button" value="verificar" onclick="calcular()">
+   
+   <script>
+
+    function calcular(){
+
+       var tp1=document.getElementById('bg')
+       var tn=String(tp1.value)
+
+        if(tn!="Angola"){
+        res.innerHTML=`<p> Voce é um <strong>Estrangeiro!</strong></p>`
+        }else{
+        res.innerHTML=`<p> Seja bem-vindo es um <strong>Angolano!</strong></p>`
+        }
+    }
+   </script>
+  <div id="res"></div> 
+</body>
+</html>

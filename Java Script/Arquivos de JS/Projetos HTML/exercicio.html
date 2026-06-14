@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multicaixa</title>
+    <link rel="stylesheet" href="estio.css">
+</head>
+<body>
+    <header>
+        <h1>
+     Bem-Vindo!
+        </h1>
+
+        <h2>
+    Introduza o seu codigo:
+        </h2>
+    </header>
+
+    <section id="part">
+        
+            <p>
+        <input type="number" name="codigo" id="codig">
+            </p>
+        
+
+        <p>
+            <input type="button" value="Acessar" onclick="Acessar()">
+        </p>
+
+        <p id="res"> 
+        Processador de codigo...
+        </p>
+
+        <p id="foto">
+        <img id="imagem" src="bds" alt="">
+    
+        
+    </section>
+
+    <div id="clics" onclick="clicar()" 
+        onmouseenter="entrar()" onmouseout="sair()">Bem-Vindo!</div>
+
+    <footer>
+        <p>&copy;Joel João Toivo</p>
+    </footer>
+
+    <script>
+        var bz=document.querySelector('div#clics')
+        
+        function clicar(){
+            window.alert("Seja Bem-vindo ao nosso site de multicaixa!🖐🖐 Fique a vontade nas novas promoções do nosso site!")
+            bz.style.background='orange'
+            
+        }
+        function entrar(){
+            bz.style.background='rgba(0, 0, 255, 0.582)'
+            
+        }
+         function sair(){
+            bz.style.background='blue'
+        }
+
+    </script>
+    <script src="jass.js"></script>
+    
+</body>
+</html>

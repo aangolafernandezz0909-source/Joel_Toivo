@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos DOM</title>
+</head>
+<style>
+    div#b1{
+        font: normal 20pt arial;
+         background-color: aqua;
+         color: rgb(0, 0, 0);
+         width: 200px;
+         height: 200px;
+         line-height: 200px;
+         text-align: center;
+    }
+</style>
+<body>
+    
+    <div id="b1" onclick="entrar()" onmouseenter="clicar()" onmouseout="Sair()">
+        Interaja...
+    </div>
+    
+<script>
+var a = document.getElementById('b1')
+
+    function entrar() {
+       
+       a.innerText='Acessou!'
+       a.style.background='yellow'
+    }
+
+    function clicar(){
+
+        a.innerText='clicou'
+    }
+    function Sair(){
+        a.innerText='Saiu'
+        a.style.background='aqua'
+        
+    }
+</script>
+    
+</body>
+</html>

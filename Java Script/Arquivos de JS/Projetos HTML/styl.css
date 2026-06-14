@@ -1,0 +1,33 @@
+body{
+    font: normal 15pt arial;
+    background: linear-gradient(to right, #00FFED ,#9D00C6);
+
+}
+
+header{
+
+    color: white;
+    text-align: center;
+
+}
+
+section{
+
+     background-color:white;
+     box-shadow: 3px 12px 14px;
+     border-radius: 60px;
+     padding: 11px;
+     height: auto;
+     width: 500px;
+     margin: auto;
+
+
+}
+
+footer{
+
+    color: white;
+    font-style: italic;
+    text-align: center;
+
+}

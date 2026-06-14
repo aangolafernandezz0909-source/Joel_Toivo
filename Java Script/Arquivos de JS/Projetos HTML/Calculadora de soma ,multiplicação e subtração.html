@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+</head>
+<style>/*Parte de CSS*/
+    body{
+        background-color: rgb(37, 0, 250);
+        font: normal 15pt arial black;
+        color: white;
+        height: 500pt;
+        line-height:50pt;
+    }
+    div#teb{
+        color: rgb(0, 0, 0);
+        background-color: white;
+       
+    }
+</style>
+<body>
+    <h1>Calculos de numeros</h1>
+    <input type="number" name="bz1" id="bz1"> +
+    <input type="number" name="bz2" id="bz2">
+    <input type="button" value="Somar" onclick="somar()">
+--------------
+
+    <input type="number" name="by1" id="by1"> x
+    <input type="number" name="by2" id="by2">
+    <input type="button" value="multiplicar" onclick="multiplicar()">
+    -----------
+    
+    <input type="number" name="br1" id="br1"> - 
+    <input type="number" name="br2" id="br2">
+    <input type="button" value="subtrair" onclick="subtrair()">
+    --------------
+
+    <script> //Parte de JS
+        
+        function somar(){
+            var bv1=document.querySelector('input#bz1')
+            var bv2=document.querySelector('input#bz2')
+            var g1=Number(bv1.value)
+            var g2=Number(bv2.value)
+            var s = g1 + g2
+            teb.innerText=`A soma de ${g1} + ${g2} é ${s}`
+        }
+
+        function multiplicar(){
+            var bg1=document.querySelector('input#by1')
+             var bg2=document.querySelector('input#by2')
+             var f1=Number(bg1.value)
+             var f2=Number(bg2.value)
+             var m = f1 * f2
+              teb.innerText=`A multiplicação de ${f1} x ${f2} é ${m}`
+
+        }
+         function subtrair(){
+
+            var vl1=document.querySelector('input#br1')
+            var vl2=document.querySelector('inpur#br2')
+            var v1=Number(vl1.value)
+            var v2=Number(vl2.value)
+            var sub = v1 - v2
+            teb.innerText=`A subtração de ${v1} - ${v2} é ${sub}`
+         }
+
+        
+               
+
+
+    </script>
+    <div id="teb">
+        Resultado...
+    </div>
+</body>
+</html>

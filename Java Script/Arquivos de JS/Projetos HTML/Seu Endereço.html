@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endereçamento</title>
+</head>
+<style>/*Parte do CSS(Edição)*/
+    body{
+        background-color: aquamarine;
+        h1{
+            color: blue;
+            font: arial 20pt
+        }
+     
+        
+    }
+</style>
+<body><!--Parte do HTML(Textos)-->
+   <h1>
+    Seu Endereçamento esta concluido!
+   </h1> 
+   <p>
+    Vc já pode acessar o nosso Site!
+   </p>
+   <p>
+    Sem nenhuma interceção
+   </p>
+   <script>
+   var nome = window.prompt("Qual é o seu nome completo?")
+    var idade=window.prompt("Quantos tens?")
+    var morada=window.prompt("Onde tu moras?")
+   var num= window.prompt("Introduza seu número de telefone")
+   var pais= window.prompt("Qual é a sua região?")
+    window.alert(`Bem-vindo ao nosso site ${nome} , sua informação está em processo`)
+
+    document.write(`Seu nome é <strong>${nome.toUpperCase()}</strong>`)
+    document.write( ` Tú tens <strong>${idade.toUpperCase()}</strong> anos`)
+    document.write( ` Vives em <strong>${morada.toUpperCase()}</strong>`)
+    document.write( ` Seu numero é ${num.toUpperCase()}`)
+    document.write( ` Vc é de origem ${pais.toUpperCase()}`)
+   </script>
+</body>
+</html>
